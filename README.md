@@ -2,6 +2,8 @@
 
 <p align="center"><b>Research the business once. Use that context to brainstorm the next campaign.</b><br><sub>A Caffeine hackathon export for company research and marketing ideation.</sub></p>
 
+![Workflow illustration: profile, research, and campaign ideation](docs/readme/overview.jpg)
+
 ## ▍The workflow
 
 ```mermaid
